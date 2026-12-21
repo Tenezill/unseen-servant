@@ -28,7 +28,7 @@ services:
     # COMPOSE_PROFILES=foundry (bundled) or omits it (bring-your-own-Foundry);
     # `make update` migrates pre-v0.3.0 installs (update-stack.mjs).
     profiles: ["foundry"]
-    image: felddy/foundryvtt:14.364.0
+    image: felddy/foundryvtt:14.371.0
     # License signature binds to the hostname — never change (HOSTING.md A2).
     hostname: foundry
     environment:
