@@ -51,7 +51,7 @@ services:
     restart: unless-stopped
 
   relay:
-    image: threehats/foundryvtt-rest-api-relay:3.4.1
+    image: threehats/foundryvtt-rest-api-relay:4.0.2
     environment:
       - APP_ENV=production
       - PORT=3010
